@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Logical</title>
+  <style>
+    :root {
+      --bg: #F5F3EC;
+      --surface: #FCFBF7;
+      --rule: #D8D3C5;
+      --ink: #1A1917;
+      --secondary: #5F5B52;
+      --muted: #847F74;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141413;
+        --surface: #1C1B19;
+        --rule: #34322D;
+        --ink: #ECE9DF;
+        --secondary: #A7A296;
+        --muted: #7D786E;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 64px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 36px 32px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 28px;
+      margin: 0;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 4px 0 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--rule);
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 19px;
+      margin: 26px 0 8px;
+    }
+    p, li {
+      color: var(--secondary);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .summary {
+      background: var(--bg);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 18px 0 24px;
+      color: var(--ink);
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="6.8" r="2.9" fill="var(--bg)" />
+          <circle cx="6.3" cy="16.7" r="2.9" fill="var(--bg)" />
+          <circle cx="17.7" cy="16.7" r="2.9" fill="var(--bg)" />
+        </svg>
+      </span>
+      <h1>Logical — Privacy Policy</h1>
+    </div>
+    <p class="updated">Effective date: December 17, 2026 &middot; Package: <code>com.logical.app</code></p>
+
+    <div class="summary">
+      <strong>Short version:</strong> Logical works 100% offline. We do not collect, transmit, sell, or share any personal data. There are no accounts, no ads, and no analytics trackers.
+    </div>
+
+    <h2>1. Data Collection</h2>
+    <p>Logical does not collect, store on external servers, or transmit any personal information or usage telemetry. The app requests no network permission and cannot communicate with external servers.</p>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>Your training progress — including XP, daily streaks, adaptive skill ratings, personal bests, completed mental math methods, and app preferences (such as theme, timer visibility, and Beginner Coach settings) — is stored locally on your device using Android <code>SharedPreferences</code>.</p>
+    <ul>
+      <li>You can reset your adaptive calibration at any time from inside <strong>Settings</strong>.</li>
+      <li>You can permanently delete all stored progress by clearing app storage in Android settings or uninstalling Logical.</li>
+      <li>If you have Android Auto Backup enabled on your device, Android may back up your local progress file (<code>logical_progress_v1.xml</code>) to your personal Google Drive backup so you can keep your progress when switching devices. This is managed entirely by Android and Google, never by us.</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <p>Logical contains no advertising networks, no third-party analytics SDKs, no crash-reporting SDKs, and no social media integrations.</p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>Because Logical collects no personal data of any kind and operates entirely offline, it is safe for learners of all ages.</p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>If a future version of Logical ever introduces optional online features, this policy will be updated clearly before those changes take effect.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have any questions about this privacy policy, please contact the developer at <a href="mailto:cruz.py27@gmail.com">cruz.py27@gmail.com</a>.</p>
+
+    <footer>
+      Logical &middot; Offline Mental Math &amp; Logic Trainer
+    </footer>
+  </main>
+</body>
+</html>
